@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+img{
+  max-width: 100%;
+}
+
+ul{
+  list-style-type: none ;
+}
+body{
+  font-family: "Epilogue", sans-serif;
+}
+
+p, li{
+  @apply opacity-75;
+}
+
+.navbar{
+  position: absolute;
+  top: -100%;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  background-color: white;
+}
+.navbar.open{
+  top: 5rem;
+}
